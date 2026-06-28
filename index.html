@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A focused self-study workspace for IB Mathematics: Analysis and Approaches HL." />
+  <title>NickolasMath — IB Math AA HL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="workspace.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="NickolasMath home"><span class="brand-mark">N</span><span>Nickolas<span class="brand-accent">Math</span></span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#overview" data-page="overview"><span>⌂</span><span data-i18n="navOverview">Overview</span></a>
+        <a class="nav-item" href="#course-guide" data-page="course"><span>ⓘ</span><span data-i18n="navCourse">Course guide</span></a>
+        <a class="nav-item" href="#learn" data-page="learn"><span>◇</span><span data-i18n="navLearn">Learn</span></a>
+        <a class="nav-item" href="#practice" data-page="practice"><span>✓</span><span data-i18n="navPractice">Practice</span></a>
+        <a class="nav-item" href="#past-papers" data-page="papers"><span>▤</span><span data-i18n="navPapers">Past papers</span></a>
+        <a class="nav-item" href="#review" data-page="review"><span>↻</span><span data-i18n="navReview">Review</span><b class="nav-count">12</b></a>
+        <a class="nav-item" href="#progress" data-page="progress"><span>⌁</span><span data-i18n="navProgress">Progress</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="language-button" id="languageButton" type="button"><span>◎</span><span id="languageLabel">English</span><small>⌄</small></button>
+        <div class="language-menu" id="languageMenu" hidden>
+          <button data-lang="en" class="selected">English <span>✓</span></button>
+          <button data-lang="zh">中文 <span>✓</span></button>
+        </div>
+        <button class="profile" type="button"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small data-i18n="student">HL student</small></span><span>•••</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb"><span>IB Mathematics</span><b>/</b><strong>Analysis & Approaches HL</strong></div>
+        <div class="top-actions"><button class="icon-button" aria-label="Search">⌕</button><button class="icon-button notification" aria-label="Notifications">♢</button></div>
+      </header>
+
+      <section class="page" id="overview">
+        <div class="welcome-row">
+          <div><p class="eyebrow" data-i18n="saturday">SATURDAY, 27 JUNE</p><h1><span data-i18n="welcome">Welcome back, Alex.</span><br><em data-i18n="welcomeSub">Let’s make today count.</em></h1></div>
+          <div class="streak"><div class="streak-icon">♨</div><div><strong>7 <span data-i18n="days">days</span></strong><span data-i18n="streak">Current streak</span></div></div>
+        </div>
+
+        <section class="focus-card">
+          <div class="focus-copy">
+            <div class="focus-top"><span class="pill"><i></i><span data-i18n="todayFocus">TODAY’S FOCUS</span></span><span class="duration">◷ 35 <span data-i18n="min">min</span></span></div>
+            <p class="topic-label" data-i18n="topic3">TOPIC 3 · GEOMETRY & TRIGONOMETRY</p>
+            <h2 data-i18n="lessonTitle">Applications of differentiation</h2>
+            <p data-i18n="lessonDescription">Build confidence with optimisation problems and connect derivatives to real-world rates of change.</p>
+            <div class="lesson-progress"><span><i style="width: 64%"></i></span><b>4 / 6 <span data-i18n="lessons">lessons</span></b></div>
+            <button class="primary-button" id="continueButton"><span data-i18n="continue">Continue learning</span><span>→</span></button>
+          </div>
+          <div class="focus-visual" aria-hidden="true">
+            <svg viewBox="0 0 420 300"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7869f6" stop-opacity=".34"/><stop offset="1" stop-color="#7869f6" stop-opacity="0"/></linearGradient></defs><path d="M22 254 H398 M45 278 V24" class="axis"/><path d="M45 250 C105 245 104 79 170 82 C225 84 242 230 295 206 C344 185 337 72 395 54 V254 H45Z" fill="url(#area)"/><path d="M45 250 C105 245 104 79 170 82 C225 84 242 230 295 206 C344 185 337 72 395 54" class="curve"/><circle cx="170" cy="82" r="6"/><path d="M118 118 L222 49" class="tangent"/><text x="226" y="47">f′(x)</text><text x="385" y="275">x</text><text x="29" y="34">y</text></svg>
+          </div>
+        </section>
+
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="yourCourse">YOUR COURSE</p><h2 data-i18n="courseTitle">AA HL learning path</h2></div><button class="text-button" data-i18n="viewSyllabus">View syllabus →</button></div>
+        <div class="topic-grid" id="topicGrid"></div>
+
+        <div class="lower-grid">
+          <section class="panel review-panel"><div class="panel-heading"><div><p class="eyebrow" data-i18n="smartReview">SMART REVIEW</p><h2 data-i18n="dueReview">Due for review</h2></div><span class="number-badge">12</span></div><p data-i18n="reviewText">Short, targeted questions based on what you’re most likely to forget.</p><div class="review-items"><span>Functions & equations <b>5</b></span><span>Calculus <b>4</b></span><span>Statistics <b>3</b></span></div><button class="secondary-button" data-i18n="startReview">Start 15-minute review</button></section>
+          <section class="panel week-panel"><div class="panel-heading"><div><p class="eyebrow" data-i18n="thisWeek">THIS WEEK</p><h2 data-i18n="consistency">Consistency</h2></div><strong>4h 25m</strong></div><div class="week-chart" id="weekChart"></div><div class="week-footer"><span data-i18n="weeklyGoal">Weekly goal</span><b>4h 25m / 6h</b></div><div class="goal-bar"><i></i></div></section>
+        </div>
+      </section>
+
+      <section class="page workspace-page" id="workspace" hidden>
+        <button class="back-button" id="backButton">← <span data-i18n="back">Back to overview</span></button>
+        <div id="workspaceContent"></div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
